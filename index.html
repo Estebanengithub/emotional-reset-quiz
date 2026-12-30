@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Why Is He Pulling Away? Take the 60-Second Quiz | Emotional Reset</title>
+<meta name="description" content="Answer 4 quick questions and find out what's really going on when he goes quiet, plus the free guide that shows you what to do next.">
+<meta property="og:title" content="Why is he pulling away? Take the 60-second quiz">
+<meta property="og:description" content="4 questions. Your honest answer. And what to do next.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4ece1;--card:#fbf7f1;--brown:#5b3a29;--accent:#a0674b;--muted:#8a7565;--line:#e3d5c4}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--brown);font-family:Montserrat,sans-serif;line-height:1.55;min-height:100vh;display:flex;flex-direction:column;align-items:center;padding:24px 16px}
+.wrap{width:100%;max-width:520px}
+.brand{font-family:'Playfair Display',serif;font-style:italic;text-align:center;color:var(--accent);font-size:15px;letter-spacing:.5px;margin-bottom:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:30px 24px;box-shadow:0 8px 30px rgba(91,58,41,.08)}
+h1,h2{font-family:'Playfair Display',serif;line-height:1.2}
+h1{font-size:30px;margin-bottom:14px}
+h2{font-size:23px;margin-bottom:18px}
+p{margin-bottom:14px;font-size:16px}
+.sub{color:var(--muted)}
+.btn{display:block;width:100%;background:var(--brown);color:#fbf7f1;border:none;border-radius:999px;padding:16px 20px;font:600 16px Montserrat,sans-serif;cursor:pointer;text-align:center;text-decoration:none;margin-top:8px;transition:background .2s}
+.btn:hover{background:var(--accent)}
+.opt{display:block;width:100%;background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:14px 16px;margin-bottom:10px;font:500 15px Montserrat,sans-serif;color:var(--brown);text-align:left;cursor:pointer;transition:all .15s}
+.opt:hover{border-color:var(--accent);background:#fdf8f3}
+.bar{height:6px;background:var(--line);border-radius:3px;margin-bottom:22px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--accent);width:0;transition:width .3s}
+.step{font-size:13px;color:var(--muted);margin-bottom:6px;text-transform:uppercase;letter-spacing:1px}
+.hide{display:none}
+.res-tag{display:inline-block;background:#efe2d3;color:var(--accent);font-weight:600;font-size:13px;padding:5px 12px;border-radius:999px;margin-bottom:12px}
+ul{margin:0 0 16px 20px}li{margin-bottom:6px}
+.small{font-size:12px;color:var(--muted);text-align:center;margin-top:18px}
+.trust{font-size:13px;color:var(--muted);text-align:center;margin-top:10px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="brand">Emotional Reset</div>
+
+<div class="card" id="intro">
+<h1>Why is he pulling away?</h1>
+<p class="sub">He was warm, present, texting first. Now he's distant and you're left guessing.</p>
+<p>Answer 4 quick questions and get an honest read on what's going on, and what actually brings him back closer.</p>
+<button class="btn" onclick="start()">Start the 60-second quiz →</button>
+<p class="trust">Free · No email needed · 100% private</p>
+</div>
+
+<div class="card hide" id="quiz">
+<div class="bar"><i id="prog"></i></div>
+<div class="step" id="stepn"></div>
+<h2 id="q"></h2>
+<div id="opts"></div>
+</div>
+
+<div class="card hide" id="result">
+<span class="res-tag" id="rtag"></span>
+<h2 id="rtitle"></h2>
+<p id="rtext"></p>
+<p><strong>The good news:</strong> this pattern is common, and it's reversible. It usually has nothing to do with how much you love him, and everything to do with one thing he isn't feeling yet.</p>
+<ul>
+<li>Why men go quiet even when they care</li>
+<li>The one emotional trigger that makes a man commit</li>
+<li>Simple phrases you can text tonight</li>
+</ul>
+<a class="btn" id="cta" href="#">Watch the free presentation →</a>
+<p class="trust">Free video · Watch it on your phone in a few minutes</p>
+</div>
+
+<p class="small">Disclosure: Emotional Reset may earn a commission if you purchase through links on this page, at no extra cost to you. This quiz is for general information and entertainment, not professional counseling.</p>
+</div>
+
+<script>
+var HOP="https://hop.clickbank.net/?affiliate=eccolisto&vendor=hissecret&tid=lp";
+var Q=[
+{q:"How has his texting changed lately?",o:[["Slower replies, shorter messages","fade"],["He disappears for days, then comes back","hot"],["Still texts, but feels distant","comfort"],["He barely texts at all","fade"]]},
+{q:"When you bring up \"what are we?\", he…",o:[["Changes the subject","hot"],["Says he's not ready for labels","hot"],["Says everything's fine, but nothing changes","comfort"],["We haven't talked about it","fade"]]},
+{q:"How do you usually react when he pulls back?",o:[["I text more to fix it","fade"],["I go quiet and wait","comfort"],["I ask him what's wrong","hot"],["I overthink and lose sleep","fade"]]},
+{q:"What do you want most right now?",o:[["For him to choose me, fully","hot"],["To feel close and wanted again","comfort"],["To stop feeling anxious about us","fade"],["To know if he's worth it","comfort"]]}
+];
+var R={
+fade:["The Quiet Fade","He's drifting, not leaving","When a man slowly fades, it's rarely about another woman. Most of the time he's stopped feeling a specific kind of need around you, and chasing him harder only pushes that need further away."],
+hot:["Hot & Cold","He wants you, but he's scared to need you","The push-pull is his way of protecting himself. He's drawn to you, but something inside him hasn't been triggered yet, the part that makes a man feel he can't lose you."],
+comfort:["The Comfort Zone","He's comfortable, but not obsessed","He's not going anywhere, but the spark that made him chase you has gone quiet. That's the stage where many relationships stall, unless you know how to wake that feeling back up."]
+};
+var i=0,score={fade:0,hot:0,comfort:0};
+function $(x){return document.getElementById(x)}
+function start(){$('intro').classList.add('hide');$('quiz').classList.remove('hide');show()}
+function show(){var it=Q[i];$('stepn').textContent="Question "+(i+1)+" of "+Q.length;$('q').textContent=it.q;$('prog').style.width=(i/Q.length*100)+"%";var h="";it.o.forEach(function(o){h+='<button class="opt" onclick="pick(\''+o[1]+'\')">'+o[0]+'</button>'});$('opts').innerHTML=h}
+function pick(k){score[k]++;i++;if(i<Q.length){show()}else{done()}}
+function done(){$('prog').style.width="100%";var best="fade";for(var k in score){if(score[k]>score[best])best=k}var r=R[best];$('rtag').textContent="Your result: "+r[0];$('rtitle').textContent=r[1];$('rtext').textContent=r[2];var src=new URLSearchParams(location.search).get('src');$('cta').href=HOP+(src?src.replace(/[^a-z0-9]/gi,'').slice(0,10):'')+best.slice(0,1);$('quiz').classList.add('hide');$('result').classList.remove('hide');window.scrollTo(0,0)}
+</script>
+</body>
+</html>
